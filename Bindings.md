@@ -1,0 +1,1 @@
+No one likes to guess when solving Sudoku puzzles.  Everyone's preferred approach is to find those empty squares that can only have one possible value; that is, those squares where all values but one can be eliminated because they will block the puzzle from being solved.

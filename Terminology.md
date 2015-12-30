@@ -1,6 +1,6 @@
 I haven't been able to find a standard terminology for talking about Sudoku puzzle solving, so I've developed one of my own which I use throughout this wiki (and the code for Sūsen).  Here goes:
 
-* **Puzzles, Squares, and Geometries**.  A _puzzle_ is a grid of fillable value spaces called _squares_ (or sometimes _cells_).  The shape of the grid is determined by the _geometry_ of the puzzle, which also determines the puzzle's _value constraints_: rules about allowed values and their placement in a solution.  For example, the standard Sudoku geometry requires that a puzzle grid be an _n_ by _n_ square whose side length _n_ is itself a perfect square (say _m_ times _m_), and its value constraints are:
+* **Puzzles, Squares, and Geometries**.  A _puzzle_ is a grid of fillable spaces called _squares_ (or sometimes _cells_).  The shape of the grid is determined by the _geometry_ of the puzzle, which also determines the puzzle's _value constraints_: rules about allowed values and their placement in a solution.  For example, the standard Sudoku geometry requires that a puzzle grid be an _n_ by _n_ square whose side length _n_ is itself a perfect square (say _m_ times _m_), and its value constraints are:
 
     * Squares can contain only the values 1 through _n_.
     * Each row must contain each allowed value exactly once.
